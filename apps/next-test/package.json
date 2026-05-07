@@ -30,7 +30,7 @@
     "@tamagui/remove-scroll": "1.8.1",
     "@tamagui/shorthands": "1.8.1",
     "@tamagui/themes": "1.8.1",
-    "next": "^13.1.4",
+    "next": "^15.5.15",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-native": "^0.71.4",
