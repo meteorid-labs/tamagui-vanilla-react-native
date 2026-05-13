@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@tamagui/build": "1.8.1",
-    "next": "^13.1.4"
+    "next": "^15.5.18"
   },
   "peerDependencies": {
     "next": "13.1.4"
